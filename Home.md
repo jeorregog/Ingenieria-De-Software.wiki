@@ -4,7 +4,7 @@
 
 ***
  
-
+# Descripcion
 En el entorno actual, las empresas que gestionan redes sociales como Instagram enfrentan el reto de interactuar de forma constante, rápida y personalizada con sus seguidores. Sin embargo, las soluciones de chat Bot disponibles suelen ser limitadas en cuanto a funciones avanzadas de análisis y soporte a la toma de decisiones de marketing. 
 
 El problema principal radica en la falta de herramientas que combinen automatización inteligente de interacciones con métricas de desempeño integradas, lo que obliga a usar múltiples plataformas y genera procesos fragmentados. 
