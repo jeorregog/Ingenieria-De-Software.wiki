@@ -33,5 +33,7 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 | Integrante 3 equipo| Juan Esteban Orrego        |Programador                     |
 | Integrante 4 equipo| Alexander Vargas           |Programador                     |
 
+***
+
 
 ### Indice
