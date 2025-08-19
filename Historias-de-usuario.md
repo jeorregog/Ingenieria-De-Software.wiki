@@ -1,25 +1,25 @@
 # Historias de Usuario
 
-| ID     | Historia de Usuario | Prioridad (MoSCoW) | Criterios de Aceptación |
-|-----------------------------------|----------------------|--------------------|--------------------------|
-| HU 01    | Como **usuario**, quiero enviar un mensaje en Facebook/Instagram/Twitter para recibir una respuesta del chatbot. | M | El chatbot debe recibir y procesar mensajes de distintas redes sociales. |
-| HU 02    | Como **chatbot**, quiero analizar el mensaje usando NLP para identificar intención y entidades. | M | El sistema clasifica correctamente al menos 80% de los mensajes en pruebas. |
-| HU 03    | Como **usuario**, quiero recibir una respuesta automática si existe en la base de conocimiento. | M | El chatbot responde de forma coherente en menos de 3 segundos. |
-| HU 04    | Como **community manager**, quiero recibir los casos no entendidos para responder manualmente. | M | Los mensajes no reconocidos se notifican automáticamente al CM. |
-| HU 05    | Como **administrador**, quiero configurar integraciones con APIs de redes sociales. | M | El chatbot se conecta a cuentas autorizadas y recibe eventos en tiempo real. |
-| HU 06    | Como **administrador**, quiero entrenar al chatbot agregando nuevas respuestas. | M | Nuevas intenciones se guardan y están disponibles tras el entrenamiento. |
-| HU 07    | Como **administrador**, quiero revisar métricas básicas (número de conversaciones, % éxito). | M | Reportes muestran métricas en un dashboard. |
-| HU NF 01    | Como **usuario**, quiero que el sistema esté disponible 24/7 para no perder mensajes. | M | Uptime mínimo 99% garantizado. |
-| HU 08    | Como **community manager**, quiero visualizar el historial de conversación antes de responder. | S | El CM puede ver las últimas interacciones del usuario. |
-| HU 09    | Como **usuario**, quiero que el chatbot soporte multimedia (imágenes, emojis, enlaces). | S | El sistema procesa y muestra contenido multimedia sin error. |
-| HU 10    | Como **administrador**, quiero definir flujos conversacionales preconfigurados. | S | Se pueden crear y editar flujos en el panel. |
-| HU 11    | Como **usuario**, quiero recibir respuestas personalizadas según la red social usada. | S | Mensajes adaptados a Facebook, Instagram o Twitter. |
-| HU 12    | Como **administrador**, quiero exportar conversaciones en CSV/Excel para análisis. | S | Exportación disponible desde el panel de administración. |
-| HU NF 02    | Como **administrador**, quiero que los datos de usuario estén cifrados en tránsito y en reposo. | S | Mensajes y credenciales deben ir cifrados (HTTPS + AES). |
-| HU 13    | Como **usuario**, quiero que el chatbot reconozca mi idioma automáticamente. | C | El sistema detecta idioma y responde en el mismo. |
-| HU 14    | Como **administrador**, quiero configurar respuestas rápidas o plantillas. | C | Se pueden guardar y reutilizar mensajes frecuentes. |
-| HU 15    | Como **community manager**, quiero recibir notificaciones en tiempo real al escalar un caso. | C | El CM recibe alertas inmediatas vía email o panel. |
-| HU 16    | Como **administrador**, quiero definir horarios de disponibilidad para respuestas automáticas. | C | El chatbot puede responder con mensajes diferentes según el horario. |
-| HU NF 03    | Como **usuario**, quiero que las respuestas sean rápidas (menos de 2 segundos promedio). | W | El sistema debe mantener un tiempo de respuesta bajo carga. |
-| HU NF 04    | Como **administrador**, quiero que el sistema escale horizontalmente ante más usuarios. | W | El chatbot soporta al menos el doble de la carga base sin caída. |
 
+| ID        | Como...             | Quiero...                                                | Para...                                                  | Prioridad |
+|-----------|---------------------|----------------------------------------------------------|----------------------------------------------------------|-----------|
+| HU-01 F   | Usuario             | Enviar un mensaje al chatbot en redes sociales           | Recibir respuesta inmediata                              | M |
+| HU-02 F   | Usuario             | Recibir respuesta automática del chatbot                 | Obtener información rápida y sin esperar                 | M |
+| HU-03 F   | Usuario             | Escalar mi caso a un humano                              | Resolver dudas complejas                                 | M |
+| HU-04 F   | CM                  | Atender conversaciones escaladas                         | Dar soporte personalizado                                | M |
+| HU-05 F   | Administrador       | Configurar integraciones con redes sociales              | Conectar el chatbot con las plataformas                  | M |
+| HU-06 F   | Administrador       | Entrenar nuevas respuestas y ajustar intenciones         | Mejorar la precisión del chatbot                         | M |
+| HU-07 F   | Administrador       | Consultar métricas e informes                            | Evaluar desempeño del chatbot                            | S |
+| HU-08 F   | Usuario             | Consultar preguntas frecuentes                           | Resolver dudas sin necesidad de un humano                | M |
+| HU-09 F   | Usuario             | Recibir notificación cuando mi caso fue respondido       | Mantenerme informado                                     | S |
+| HU-10 F   | CM                  | Revisar historial de conversación                        | Tener contexto del usuario                               | M |
+| HU-11 NF  | Administrador       | Ser notificado de fallos de conexión                     | Garantizar la confiabilidad del sistema                  | S |
+| HU-12 F   | Administrador       | Definir horarios de disponibilidad del chatbot           | Alinearlo con el horario de atención de la empresa       | C |
+| HU-13 F   | Usuario             | Usar el chatbot en varias redes (FB, IG, Twitter)        | Acceder desde mi plataforma preferida                    | M |
+| HU-14 F   | Administrador       | Asignar permisos diferenciados a otros usuarios          | Mantener seguridad en la administración                  | S |
+| HU-15 F   | Usuario             | Valorar la atención recibida (encuesta breve)            | Mejorar la calidad del servicio                          | C |
+| HU-16 F   | CM                  | Etiquetar conversaciones por tema                        | Clasificar y organizar mejor las interacciones           | S |
+| HU-17 NF  | Usuario             | Que el chatbot use un lenguaje natural cercano y amigable| Sentirme cómodo y comprendido                            | C |
+| HU-18 F   | Administrador       | Exportar conversaciones y métricas                       | Compartirlas en reportes externos                        | C |
+| HU-19 NF  | Administrador       | Autenticación de dos factores (2FA)                      | Garantizar seguridad en accesos                          | M |
+| HU-20 NF  | Administrador       | Que el chatbot escale horizontalmente con la demanda     | Mantener rendimiento en picos de usuarios                | S |
