@@ -37,3 +37,4 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 
 
 ### Indice
+[Diagramas](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Diagramas)
