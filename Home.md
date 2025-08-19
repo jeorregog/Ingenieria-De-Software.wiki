@@ -21,3 +21,4 @@ Se integre con otras herramientas de marketing digital para potenciar campañas.
 
 Este software será integral, escalable y orientado a resultados, diferenciándose de la competencia por combinar comunicación automatizada y análisis avanzado en una sola plataforma. 
 ***
+### Indice
