@@ -3,7 +3,6 @@
 </p>
 
 ***
- 
 # Descripcion
 En el entorno actual, las empresas que gestionan redes sociales como Instagram enfrentan el reto de interactuar de forma constante, rápida y personalizada con sus seguidores. Sin embargo, las soluciones de chat Bot disponibles suelen ser limitadas en cuanto a funciones avanzadas de análisis y soporte a la toma de decisiones de marketing. 
 
@@ -21,4 +20,18 @@ Se integre con otras herramientas de marketing digital para potenciar campañas.
 
 Este software será integral, escalable y orientado a resultados, diferenciándose de la competencia por combinar comunicación automatizada y análisis avanzado en una sola plataforma. 
 ***
+
+# Personas y roles.
+
+| Persona            | Nombre                     | Descripción del Rol |
+|--------------------|----------------------------|---------------------|
+| Scrum Master       | Elizabeth Suescún Monsalve |Profesora del curso                     |
+| Product Owner      | MAGNETO                    |Dueño del producto                     |
+| Líder Técnico      | Juan Camilo                |Lider tecnico                     |
+| Integrante 1 equipo| Simón Tovar T              |Programador                     |
+| Integrante 2 equipo| Jerónimo Rodríguez         |Programador                     |
+| Integrante 3 equipo| Juan Esteban Orrego        |Programador                     |
+| Integrante 4 equipo| Alexander Vargas           |Programador                     |
+
+
 ### Indice
