@@ -40,3 +40,5 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 [Diagramas](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Diagramas)
 
 [Aplicaciones similares](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Aplicaciones-Similares.)
+
+[Historias de usuario](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Historias-de-usuario)
