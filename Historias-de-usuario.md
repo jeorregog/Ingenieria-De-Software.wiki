@@ -1,7 +1,7 @@
 # Historias de Usuario
 
 | ID     | Historia de Usuario | Prioridad (MoSCoW) | Criterios de Aceptación |
-|----------|----------------------|--------------------|--------------------------|
+|-----------------------------------|----------------------|--------------------|--------------------------|
 | HU 01    | Como **usuario**, quiero enviar un mensaje en Facebook/Instagram/Twitter para recibir una respuesta del chatbot. | M | El chatbot debe recibir y procesar mensajes de distintas redes sociales. |
 | HU 02    | Como **chatbot**, quiero analizar el mensaje usando NLP para identificar intención y entidades. | M | El sistema clasifica correctamente al menos 80% de los mensajes en pruebas. |
 | HU 03    | Como **usuario**, quiero recibir una respuesta automática si existe en la base de conocimiento. | M | El chatbot responde de forma coherente en menos de 3 segundos. |
