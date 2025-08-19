@@ -1,1 +1,1 @@
-Welcome to the Ingenieria-De-Software wiki!
+![alt](<img width="1260" height="1005" alt="image" src="https://github.com/user-attachments/assets/d7e46439-1f1c-4f69-8a4d-cfad68a5c5d4" />)
