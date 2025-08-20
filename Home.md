@@ -52,4 +52,5 @@ https://www.design.com/s/logo-maker?code=25OFFSEM&utm_medium=cpc&utm_source=goog
 * Repositorio de ejemplo del curso
 https://github.com/EAFIT-Ingenieria-Software/HotelSuite
 * ChatGPT
+
 El uso de chat fue usado principalmente para investigar los temas que no fueron explicados en clase y fueron dejados para nuestra investigacion y tambien para ayudar a acomodar algunas cosas de la wiki para la estetica.
