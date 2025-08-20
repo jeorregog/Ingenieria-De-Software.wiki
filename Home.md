@@ -47,6 +47,7 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 ***
 # Referencias
 * IA usada para generar el logo 
+
 https://www.design.com/s/logo-maker?code=25OFFSEM&utm_medium=cpc&utm_source=google&utm_campaign=south_america_generic_logo_ai_max&utm_adgroup=logo_language&utm_content=769431353757&utm_keyword=generador+de+logos&utm_network=g&gad_source=1&gad_campaignid=21475328113&gbraid=0AAAAADwF9LBZa4RLepkJph2ZLMefEVQ7G&gclid=Cj0KCQjwwZDFBhCpARIsAB95qO3qm_g5iQyLuBcFowhdTIFcLohBfPREIc-_u0sxHJfvPgYApLfcEQsaAgU3EALw_wcB
 * promp Chatbot, ART
 * Repositorio de ejemplo del curso
