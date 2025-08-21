@@ -48,6 +48,8 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 [Pruebas de aceptacion](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Pruebas-de-aceptaci%C3%B3n)
 
 [Pruebas de concepto](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Pruebas-de-concepto)
+
+[Sketch inicial](https://github.com/jeorregog/Ingenieria-De-Software/wiki/Sketch-Iniciales)
 ***
 # Referencias
 * IA usada para generar el logo 
