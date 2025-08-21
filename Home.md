@@ -62,3 +62,8 @@ https://github.com/EAFIT-Ingenieria-Software/HotelSuite
 * ChatGPT
 
 El chat fue usado principalmente para investigar los temas que no fueron explicados en clase y fueron dejados para nuestra investigacion y tambien para ayudar a acomodar algunas cosas de la wiki para la estetica.
+
+* Balsamiq
+
+https://balsamiq.com
+Se uso para el sketch inicial
