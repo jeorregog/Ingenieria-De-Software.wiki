@@ -34,7 +34,7 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 | Integrante 4 equipo| Alexander Vargas           |Programador                     |
 
 ***
-[Video primera entrega](https://youtu.be/nddGDSPCeGw)
+# [Video primera entrega](https://youtu.be/nddGDSPCeGw)
 ***
 
 
